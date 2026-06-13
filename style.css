@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.8)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1920");
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:850px;
+
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.08);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.4);
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:25px;
+}
+
+.search-box{
+    display:flex;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+input{
+    flex:1;
+    padding:15px 20px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+
+    background:rgba(255,255,255,0.15);
+    color:white;
+
+    font-size:16px;
+}
+
+input::placeholder{
+    color:#ddd;
+}
+
+button{
+    padding:15px 28px;
+    border:none;
+    border-radius:12px;
+
+    background:linear-gradient(
+    135deg,
+    #ff416c,
+    #ff4b2b);
+
+    color:white;
+    cursor:pointer;
+
+    font-size:16px;
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+.movie-card{
+    margin-top:20px;
+
+    display:flex;
+    gap:25px;
+    align-items:flex-start;
+
+    text-align:left;
+
+    background:rgba(255,255,255,0.08);
+    border-radius:18px;
+    padding:20px;
+}
+
+.movie-card img{
+    width:250px;
+    border-radius:15px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.5);
+}
+
+.movie-info{
+    flex:1;
+}
+
+.movie-info h2{
+    margin-bottom:15px;
+    font-size:2rem;
+}
+
+.movie-info p{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+.error{
+    color:#ff5b5b;
+    font-size:20px;
+    margin-top:20px;
+}
+
+.loading{
+    font-size:18px;
+    margin-top:20px;
+}
+
+@media(max-width:768px){
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    .movie-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .movie-card img{
+        width:100%;
+        max-width:280px;
+        margin:auto;
+    }
+
+    .movie-info{
+        text-align:left;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+}
